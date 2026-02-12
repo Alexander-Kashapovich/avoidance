@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="UnitData" load_steps=4 format=3 uid="uid://rfny3qaagaei"]
+
+[ext_resource type="PackedScene" uid="uid://f6yiut83fe8t" path="res://game/unit/attack/spit.tscn" id="1_dlnsi"]
+[ext_resource type="Script" uid="uid://cffqabcs7381y" path="res://game/unit/unit_data.gd" id="2_aib8w"]
+[ext_resource type="Texture2D" uid="uid://bo4ktg1salnm7" path="res://assets/units_sprites/lave.png" id="3_fpn53"]
+
+[resource]
+script = ExtResource("2_aib8w")
+unit_id = 2
+nom = "Lave"
+texture = ExtResource("3_fpn53")
+max_hp = 6.0
+dmg = 1.0
+attack_range = 170.0
+cd = 1.8
+projectile = ExtResource("1_dlnsi")
+attack_sound = 1
+speed = 115.0
+metadata/_custom_type_script = "uid://cffqabcs7381y"

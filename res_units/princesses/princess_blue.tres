@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="UnitData" load_steps=3 format=3 uid="uid://bcegeqbb5r4sv"]
+
+[ext_resource type="Script" uid="uid://cffqabcs7381y" path="res://game/unit/unit_data.gd" id="1_w5dy0"]
+[ext_resource type="Texture2D" uid="uid://cc8ill4t7f6kr" path="res://assets/units_sprites/princess_1.png" id="2_jixbq"]
+
+[resource]
+script = ExtResource("1_w5dy0")
+nom = "Blue"
+texture = ExtResource("2_jixbq")
+dmg = 5.0
+attack_range = 20.0
+speed = 145.0
+metadata/_custom_type_script = "uid://cffqabcs7381y"

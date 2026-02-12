@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="Level" load_steps=4 format=3 uid="uid://myw47lr7ptgw"]
+
+[ext_resource type="Texture2D" uid="uid://cylbdfjrq57v1" path="res://assets/level1_bg.png" id="1_6yo27"]
+[ext_resource type="Script" uid="uid://bpbij3p466fs" path="res://level.gd" id="1_x3cmq"]
+[ext_resource type="Resource" uid="uid://dhwwo8lisqh1c" path="res://res_units/princesses/test_princess.tres" id="2_c0uh0"]
+
+[resource]
+script = ExtResource("1_x3cmq")
+bg = ExtResource("1_6yo27")
+time = 99999.0
+princess = ExtResource("2_c0uh0")
+swarmians = Dictionary[int, int]({
+0: 2000,
+1: 2000
+})
+metadata/_custom_type_script = "uid://bpbij3p466fs"

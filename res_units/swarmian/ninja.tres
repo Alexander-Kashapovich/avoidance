@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="UnitData" load_steps=3 format=3 uid="uid://dmof7cb3t1ayp"]
+
+[ext_resource type="Script" uid="uid://cffqabcs7381y" path="res://game/unit/unit_data.gd" id="1_rlo3i"]
+[ext_resource type="Texture2D" uid="uid://bb7y5de76mngp" path="res://assets/units_sprites/ninja.png" id="2_jajil"]
+
+[resource]
+script = ExtResource("1_rlo3i")
+unit_id = 4
+nom = "Ninja"
+texture = ExtResource("2_jajil")
+max_hp = 15.0
+dmg = 3.0
+cd = 0.8
+speed = 145.0
+metadata/_custom_type_script = "uid://cffqabcs7381y"

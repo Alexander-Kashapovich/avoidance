@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="UnitData" load_steps=3 format=3 uid="uid://rq8hr0vnq013"]
+
+[ext_resource type="Script" uid="uid://cffqabcs7381y" path="res://game/unit/unit_data.gd" id="1_7pdi6"]
+[ext_resource type="Texture2D" uid="uid://bmq1qwtnno6tw" path="res://assets/units_sprites/glist.png" id="2_3acek"]
+
+[resource]
+script = ExtResource("1_7pdi6")
+unit_id = 1
+nom = "Glist"
+texture = ExtResource("2_3acek")
+max_hp = 8.0
+dmg = 1.0
+attack_sound = 1
+speed = 130.0
+metadata/_custom_type_script = "uid://cffqabcs7381y"
