@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="UnitData" load_steps=3 format=3 uid="uid://cjbt5hf6f3mwo"]
+
+[ext_resource type="Script" uid="uid://cffqabcs7381y" path="res://game/unit/unit_data.gd" id="1_d5wpf"]
+[ext_resource type="Texture2D" uid="uid://dkwhrufcllpug" path="res://assets/units_sprites/test.png" id="2_d5wpf"]
+
+[resource]
+script = ExtResource("1_d5wpf")
+nom = "dbg"
+texture = ExtResource("2_d5wpf")
+max_hp = 5.0
+metadata/_custom_type_script = "uid://cffqabcs7381y"
